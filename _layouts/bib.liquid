@@ -218,6 +218,9 @@
       {% if entry.code %}
         <a href="{{ entry.code }}" class="btn btn-sm z-depth-0"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
       {% endif %}
+      {% if entry.dataset %}
+        <a href="{{ entry.dataset }}" class="btn btn-sm z-depth-0"><i class="fa-solid fa-database" aria-hidden="true"></i> Dataset</a>
+      {% endif %}
       {% if entry.demo %}
         <a href="{{ entry.demo }}" class="btn btn-sm z-depth-0"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo</a>
       {% endif %}
